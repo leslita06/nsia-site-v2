@@ -75,3 +75,5 @@ pres.forEach(b=>b.addEventListener('click',()=>apply(b)));
 const qp=new URLSearchParams(location.search).get('p');if(qp){const b=pres.find(x=>x.querySelector('img').src.includes('p-'+qp+'.jpg'));if(b)apply(b)}
 extra();
 })();
+
+(function(){document.querySelectorAll('.fx').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')})})})();
